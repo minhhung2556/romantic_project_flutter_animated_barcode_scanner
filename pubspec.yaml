@@ -5,8 +5,8 @@ homepage: https://romanticdeveloper.com
 repository: https://github.com/minhhung2556/romantic_project_flutter_animated_barcode_scanner
 
 environment:
-  sdk: '>=3.4.3 <4.0.0'
-  flutter: ">=1.17.0"
+  sdk: ^3.13.0
+  flutter: ">=3.47.0"
 
 dependencies:
   flutter:
@@ -14,6 +14,7 @@ dependencies:
   google_mlkit_commons: ^0.11.0
   google_mlkit_barcode_scanning: ^0.14.1
   camera: ^0.11.2
+  material_ui: ^1.12.0
 
 dev_dependencies:
   flutter_test:
