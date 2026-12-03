@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Draw a rectangle outside of a barcode.
 /// [cornerPoints] : corner points of the barcode on the image.

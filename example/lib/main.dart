@@ -1,7 +1,4 @@
-import 'dart:io';
-
-import 'package:camera/camera.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_animated_barcode_scanner/flutter_animated_barcode_scanner.dart';
 
