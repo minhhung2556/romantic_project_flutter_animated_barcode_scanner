@@ -22,10 +22,9 @@ See full implementation in the [example](https://github.com/minhhung2556/romanti
 ## Development Environment
 
 ```
-[✓] Flutter (Channel stable, 3.35.6, on macOS 26.0 25A354 darwin-arm64, locale en-VN)
-[✓] Android toolchain - develop for Android devices (Android SDK version 36.0.0)
-[✓] Xcode - develop for iOS and macOS (Xcode 16.4)
-[✓] Chrome - develop for the web
-[✓] Android Studio (version 2025.1)
-[✓] VS Code (version 1.104.3)
+Flutter 3.50.1 (channel stable), Dart 3.14.0
 ```
+
+Requires Flutter >= 3.47.0. This package uses [`material_ui`](https://pub.dev/packages/material_ui) instead of `package:flutter/material.dart`.
+
+If your app still imports `package:flutter/material.dart`, see the [migration guide](https://docs.flutter.dev/release/breaking-changes/material-ui-and-cupertino-ui).
