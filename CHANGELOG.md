@@ -10,6 +10,8 @@
   * Added widget tests for `AnimatedBarcodeFinder` and `BasicBarcodeRectangle`.
 * **Example**:
   * Migrated to `material_ui` and removed unused imports.
+  * Upgraded the Android project (Gradle 9.5.0, Android Gradle Plugin 9.3.1, Kotlin 2.4.20) to build with Flutter 3.50.1.
+  * Refreshed `demo.gif`, recorded on a foldable device (Pixel 9 Pro Fold emulator).
 
 ## [2.0.0] - 14/10/2025
 
