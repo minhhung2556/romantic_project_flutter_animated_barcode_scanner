@@ -19,7 +19,7 @@ class BarcodeX {
 
   @override
   String toString() {
-    return '[${DateTime.now}]BarcodeX(rawValue=${barcode.rawValue},imageSize=$imageSize)';
+    return '[${DateTime.now()}]BarcodeX(rawValue=${barcode.rawValue},imageSize=$imageSize)';
   }
 
   /// List of [Barcode] corner points in [Offset].
