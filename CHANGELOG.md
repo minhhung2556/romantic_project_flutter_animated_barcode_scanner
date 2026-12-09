@@ -1,3 +1,12 @@
+## [3.0.1] - 09/12/2026
+
+* **Bug fixes**:
+  * `CameraImageX.getOriginalImageBytes` no longer returns trailing padding bytes after the plane data.
+  * `CameraPreviewWrapper` now shows `placeHolderCameraUnavailable` when no camera is available.
+  * `BarcodeX.toString` prints the current time instead of the function reference.
+* **Tests**:
+  * Added unit and widget tests for the processor, camera preview, scanner preview and its wrapper (mocked camera platform and ML Kit); coverage is now above 90%.
+
 ## [3.0.0] - 04/12/2026
 
 * **Breaking Changes**:
