@@ -101,6 +101,26 @@ void main() {
     expect(fake.createdCount, 0);
   });
 
+  testWidgets('shows the unavailable placeholder when no camera is available',
+      (tester) async {
+    fake.cameras = [];
+    await pumpApp(
+      tester,
+      CameraPreviewWrapper(
+        cameraControllerBuilder: controllerBuilder(),
+        originalPreferredOrientations: const [],
+        onCameraIsReady: ready.add,
+        onCameraIsStreaming: streamed.add,
+        placeHolderCameraUnavailable: const Text('no camera'),
+        placeHolderCameraInitializing: const Text('loading'),
+      ),
+    );
+    await settle(tester);
+
+    expect(find.text('no camera'), findsOneWidget);
+    expect(find.text('loading'), findsNothing);
+  });
+
   testWidgets('shows a message when listing cameras fails', (tester) async {
     fake.throwOnAvailableCameras = true;
     await pumpApp(tester, wrapper());

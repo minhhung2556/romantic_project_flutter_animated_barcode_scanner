@@ -293,7 +293,7 @@ class _CameraPreviewWrapperState extends State<CameraPreviewWrapper>
     } else if (cameraAvailable == false) {
       // Show unavailable placeholder if the camera is not available.
       return Center(
-          child: widget.placeHolderCameraInitializing ??
+          child: widget.placeHolderCameraUnavailable ??
               Text(
                 'Camera is not available!',
                 style: Theme.of(context).textTheme.labelMedium,

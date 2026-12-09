@@ -70,8 +70,8 @@ extension CameraImageX on CameraImage {
       for (final plane in planes) {
         allBytes.putUint8List(plane.bytes);
       }
-      final imageBytes = allBytes.done().buffer.asUint8List();
-      return imageBytes;
+      final data = allBytes.done();
+      return data.buffer.asUint8List(data.offsetInBytes, data.lengthInBytes);
     } catch (e) {
       debugPrint('CameraImageX.bytes.error: $e');
     }

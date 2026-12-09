@@ -43,5 +43,6 @@ void main() {
 
     expect(text, contains('rawValue=abc'));
     expect(text, contains('imageSize=Size(100.0, 200.0)'));
+    expect(text, isNot(contains('Closure')));
   });
 }

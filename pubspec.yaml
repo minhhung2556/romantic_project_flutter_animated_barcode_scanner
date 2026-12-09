@@ -1,6 +1,6 @@
 name: flutter_animated_barcode_scanner
 description: This package simplifies adding barcode scanning to your app with an animated finder that guides users and highlights barcodes. It's a powerful tool to enhance your app!
-version: 3.0.0
+version: 3.0.1
 homepage: https://romanticdeveloper.com
 repository: https://github.com/minhhung2556/romantic_project_flutter_animated_barcode_scanner
 

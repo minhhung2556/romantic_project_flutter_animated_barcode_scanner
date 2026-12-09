@@ -17,7 +17,7 @@ void main() {
   });
 
   group('getOriginalImageBytes', () {
-    test('starts with the bytes of all planes in order', () {
+    test('returns exactly the bytes of all planes in order', () {
       final image = _image();
       final expected = <int>[
         for (final p in image.planes) ...p.bytes,
@@ -25,8 +25,7 @@ void main() {
 
       final bytes = image.getOriginalImageBytes;
 
-      expect(bytes.length, greaterThanOrEqualTo(expected.length));
-      expect(bytes.sublist(0, expected.length), expected);
+      expect(bytes, expected);
     });
   });
 
